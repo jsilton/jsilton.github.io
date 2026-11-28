@@ -2,18 +2,18 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
     "allow": [
-      "Bash(git status:*)",
-      "Bash(git diff:*)",
-      "Bash(git log:*)",
-      "Bash(git show:*)",
-      "Bash(git ls-files:*)",
-      "Bash(git rev-parse:*)",
-      "Bash(git grep:*)",
-      "Bash(git blame:*)",
-      "Bash(git merge-base:*)",
+      "Bash(git status)",
+      "Bash(git status --short)",
+      "Bash(git diff)",
+      "Bash(git diff --stat)",
+      "Bash(git diff --cached)",
+      "Bash(git diff --cached --stat)",
+      "Bash(git diff --name-only)",
+      "Bash(git log --oneline)",
+      "Bash(git ls-files)",
+      "Bash(git rev-parse --show-toplevel)",
       "Bash(git branch --show-current)",
-      "Bash(jekyll build)",
-      "Bash(bundle exec jekyll build)"
+      "Bash(jekyll build)"
     ]
   }
 }
