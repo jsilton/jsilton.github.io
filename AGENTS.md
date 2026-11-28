@@ -5,6 +5,7 @@ built with Jekyll and GitHub Pages. Start with `README.md`; posts live in
 `_posts/`, with shared layouts in `_layouts/` and includes in `_includes/`.
 Preserve existing content and configuration. Instruction maintenance does not
 authorize changing public content, build settings or production deployment.
+See `KNOWN-GAPS.md` for what is unreviewed, unverifiable, untested or stale.
 
 ## Substantial work
 
